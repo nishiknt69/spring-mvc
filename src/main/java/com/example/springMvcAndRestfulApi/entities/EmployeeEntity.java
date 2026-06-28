@@ -1,5 +1,6 @@
 package com.example.springMvcAndRestfulApi.entities;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -28,5 +29,10 @@ public class EmployeeEntity {
 
     private LocalDate dateOfJoining;
 
-    private Boolean Active;
+    @JsonProperty("isActive")
+    private Boolean isActive;
+
+    private Double salary;
+
+    private String role;
 }
